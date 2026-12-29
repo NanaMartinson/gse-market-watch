@@ -1,6 +1,6 @@
 # GSE Market Watch
 
-A market intelligence terminal for the Ghana Stock Exchange.
+A market intelligence terminal for the Ghana Stock Exchange. Live at [gse-market-watch.vercel.app](https://gse-market-watch.vercel.app).
 
 ![GSE Market Watch](https://img.shields.io/badge/GSE-Market%20Watch-yellow)
 
@@ -12,6 +12,18 @@ A market intelligence terminal for the Ghana Stock Exchange.
 - 📥 CSV download for any stock
 - 🌙 Dark theme
 - 🔄 Automated daily updates
+
+## Data and Methodology
+
+- **Prices:** the Ghana Stock Exchange's official Daily Shares & ETFs data ([gse.com.gh/trading-and-data](https://gse.com.gh/trading-and-data/)). Coverage starts on 25 June 2007, the earliest daily data the GSE publishes, and runs to the latest trading day in `seeds/`. Closing prices are the GSE's volume-weighted average price (VWAP).
+- **Cleaning:** the GSE's table contains a few errors, such as the same date listed twice with another day's prices (for example 12/02/2024 and 24/09/2024) and rows dated on weekends. `build_data.py` drops weekend-dated rows, keeps the row nearest the previous close when a date repeats, and drops single-day spikes of more than 50% that reverse the next day.
+- **52-week high and low:** highest and lowest closing price in the 52 weeks to the latest date.
+- **Volatility (30d):** sample standard deviation of the last 30 daily returns, annualised by √252.
+- **Sharpe ratio (30d):** annualised mean daily return over the same 30 days, less the risk-free rate, divided by annualised volatility.
+- **Risk-free rate:** Bank of Ghana 91-day Treasury bill interest rate, 4.8299% at tender 2038 of 21 December 2026 ([source](https://www.bog.gov.gh/treasury-and-the-markets/treasury-bill-rates/)). Update `RISK_FREE_RATE` in `src/App.jsx` periodically.
+- **Returns:** period returns count trading days (1W = 5, 1M = 21, 3M = 63, 6M = 126, 1Y = 252). YTD compares the latest close with the last close of the previous year.
+
+For education only, not investment advice.
 
 ## Project Structure
 
@@ -25,6 +37,8 @@ gse-market-watch/
 │   ├── GCB.csv
 │   └── ...
 ├── scripts/
+│   ├── fetch_gse_daily.py # Adds new trading days from the GSE site
+│   ├── process_upload.py  # Imports CSVs dropped in uploads/
 │   └── build_data.py      # Converts CSVs to JSON
 ├── src/
 │   ├── App.jsx            # Main React component
@@ -45,7 +59,7 @@ gse-market-watch/
 ### 1. Clone and install dependencies
 
 ```bash
-git clone https://github.com/yourusername/gse-market-watch.git
+git clone https://github.com/NanaMartinson/gse-market-watch.git
 cd gse-market-watch
 npm install
 ```
@@ -78,7 +92,7 @@ Open http://localhost:5173
 
 ### Option 1: One-Click Deploy
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/gse-market-watch)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/NanaMartinson/gse-market-watch)
 
 ### Option 2: Manual Setup
 
@@ -91,12 +105,17 @@ Open http://localhost:5173
 
 ## Automated Updates
 
-The GitHub Action (`.github/workflows/daily_update.yml`) runs daily at 6 PM UTC:
+The GitHub Action (`.github/workflows/daily_update.yml`) runs at 6 PM UTC, Monday to Friday:
 
-1. Pulls latest code
-2. Runs `build_data.py` to regenerate JSON from CSVs
-3. Commits and pushes changes
-4. Vercel auto-deploys the update
+1. Runs `scripts/fetch_gse_daily.py`, which reads the official Daily Shares & ETFs table on [gse.com.gh](https://gse.com.gh/trading-and-data/) and adds every new trading day to `seeds/`
+2. Runs `build_data.py` to regenerate the JSON
+3. Commits and pushes, and Vercel redeploys
+
+The GSE site sits behind a security check that can block requests from GitHub's servers. When that happens the fetch step shows a warning and nothing new is added; use the upload method below, or run the fetch script from your own computer:
+
+```bash
+python scripts/fetch_gse_daily.py
+```
 
 To trigger manually: Go to Actions → Daily Data Update → Run workflow
 
@@ -104,7 +123,7 @@ To trigger manually: Go to Actions → Daily Data Update → Run workflow
 
 You can update the stock data by uploading CSV files directly on GitHub:
 
-1. Download the daily prices CSV from the GSE website
+1. Download the Daily Shares & ETFs CSV from the [GSE Trading & Data page](https://gse.com.gh/trading-and-data/) (any number of days)
 2. Go to the [`uploads/`](./uploads) folder in this repository
 3. Click "Add file" → "Upload files"
 4. Drag and drop your CSV file(s)
