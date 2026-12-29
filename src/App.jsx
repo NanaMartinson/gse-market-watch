@@ -3,8 +3,12 @@ import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContai
 import { ArrowUp, ArrowDown, Download, Search, RefreshCw, TrendingUp, Activity, Info } from 'lucide-react';
 
 // --- CONFIG ---
-// Ghana 91-day T-bill rate (update periodically)
-const RISK_FREE_RATE = 0.056289; // 5.63% annualized (Aug 2026 GH 91-day T-bill)
+// Risk-free rate: Ghana 91-day Treasury bill interest rate (update periodically)
+// Source: Bank of Ghana, Treasury Bill Rates, tender 2038 of 21 Dec 2026: 4.8299%
+// https://www.bog.gov.gh/treasury-and-the-markets/treasury-bill-rates/
+const RISK_FREE_RATE = 0.048299;
+const RISK_FREE_AS_OF = "21 Dec 2026";
+const riskFreeLabel = `${(RISK_FREE_RATE * 100).toFixed(2)}%`;
 
 // --- COMPONENTS ---
 const Card = ({ children, className = "" }) => (
@@ -114,11 +118,8 @@ export default function GSEApp() {
     
     // Handle YTD separately
     if (timeRange === "YTD") {
-      const currentYear = new Date().getFullYear();
-      return history.filter(h => {
-        const year = new Date(h.date).getFullYear();
-        return year === currentYear;
-      });
+      const dataYear = history.length ? history[history.length - 1].date.slice(0, 4) : null;
+      return history.filter(h => h.date.slice(0, 4) === dataYear);
     }
     
     const ranges = {
@@ -191,11 +192,13 @@ export default function GSEApp() {
     if (dailyReturns.length >= 20) {
       const recentReturns = dailyReturns.slice(-30); // Last 30 trading days
       const mean = recentReturns.reduce((a, b) => a + b, 0) / recentReturns.length;
-      const variance = recentReturns.reduce((a, b) => a + Math.pow(b - mean, 2), 0) / recentReturns.length;
+      // Sample variance (n - 1)
+      const variance = recentReturns.reduce((a, b) => a + Math.pow(b - mean, 2), 0) / (recentReturns.length - 1);
       const dailyVol = Math.sqrt(variance);
       volatility = dailyVol * Math.sqrt(252) * 100; // Annualized as percentage
       
-      // Sharpe Ratio: (Annualized Return - Risk Free Rate) / Annualized Volatility
+      // Sharpe ratio over the same 30 trading days:
+      // (annualised mean daily return - risk-free rate) / annualised volatility
       if (volatility > 0) {
         const annualizedReturn = mean * 252; // Annualized mean return
         sharpeRatio = (annualizedReturn - RISK_FREE_RATE) / (volatility / 100);
@@ -211,21 +214,16 @@ export default function GSEApp() {
       return ((newPrice - oldPrice) / oldPrice) * 100;
     };
     
-    // YTD return - find first trading day of current year
+    // YTD return: latest close against the last close of the previous year,
+    // using the year of the latest data point
     let ytdReturn = null;
     if (history.length > 0) {
-      const currentYear = new Date().getFullYear();
-      const ytdHistory = history.filter(h => {
-        const d = new Date(h.date);
-        return d.getFullYear() === currentYear;
-      });
-      
-      if (ytdHistory.length > 1) {
-        const firstPrice = ytdHistory[0].close;
-        const lastPrice = ytdHistory[ytdHistory.length - 1].close;
-        if (firstPrice > 0) {
-          ytdReturn = ((lastPrice - firstPrice) / firstPrice) * 100;
-        }
+      const dataYear = history[history.length - 1].date.slice(0, 4);
+      const priorYear = history.filter(h => h.date.slice(0, 4) < dataYear && h.close > 0);
+      if (priorYear.length > 0) {
+        const basePrice = priorYear[priorYear.length - 1].close;
+        const lastPrice = history[history.length - 1].close;
+        ytdReturn = ((lastPrice - basePrice) / basePrice) * 100;
       }
     }
     
@@ -297,7 +295,7 @@ export default function GSEApp() {
              </div>
           </div>
           <div className="text-xs text-slate-500">
-            Risk-free rate: {(RISK_FREE_RATE * 100).toFixed(0)}% (91-day T-bill)
+            Risk-free rate: {riskFreeLabel} (BoG 91-day T-bill, {RISK_FREE_AS_OF})
           </div>
         </div>
       </nav>
@@ -446,8 +444,8 @@ export default function GSEApp() {
              <h3 className="text-lg font-semibold mb-4 text-slate-300">Key Statistics</h3>
              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <MetricCard label="Previous Close" value={`GH₵ ${selectedStock.prevClose?.toFixed(2) || 'N/A'}`} />
-                <MetricCard label="52-Week High" value={`GH₵ ${selectedStock.yearHigh?.toFixed(2) || 'N/A'}`} />
-                <MetricCard label="52-Week Low" value={`GH₵ ${selectedStock.yearLow?.toFixed(2) || 'N/A'}`} />
+                <MetricCard label="52-Week High" value={`GH₵ ${selectedStock.yearHigh?.toFixed(2) || 'N/A'}`} tooltip="Highest closing price in the last 52 weeks" />
+                <MetricCard label="52-Week Low" value={`GH₵ ${selectedStock.yearLow?.toFixed(2) || 'N/A'}`} tooltip="Lowest closing price in the last 52 weeks" />
                 <MetricCard label="Volume" value={selectedStock.volume?.toLocaleString() || '0'} />
                 <MetricCard label="Avg Vol (10d)" value={selectedStock.avgVolume10d?.toLocaleString() || '0'} />
                 <MetricCard label="Avg Vol (30d)" value={selectedStock.avgVolume30d?.toLocaleString() || '0'} />
@@ -463,12 +461,12 @@ export default function GSEApp() {
                 <MetricCard 
                   label="Volatility (30d)" 
                   value={metrics.volatility ? `${metrics.volatility.toFixed(2)}%` : 'N/A'} 
-                  tooltip="Annualized standard deviation of daily returns"
+                  tooltip="Standard deviation of the last 30 daily returns, annualised (x √252)"
                 />
                 <MetricCard 
-                  label="Sharpe Ratio" 
+                  label="Sharpe Ratio (30d)" 
                   value={metrics.sharpeRatio !== null && metrics.sharpeRatio !== undefined ? metrics.sharpeRatio.toFixed(2) : 'N/A'} 
-                  tooltip={`Risk-adjusted return (using ${(RISK_FREE_RATE * 100).toFixed(0)}% T-bill rate)`}
+                  tooltip={`Last 30 trading days, annualised, against the ${riskFreeLabel} 91-day T-bill rate`}
                 />
                 <MetricCard 
                   label="Daily Change" 
@@ -499,7 +497,7 @@ export default function GSEApp() {
 
       {/* Footer */}
       <footer className="border-t border-slate-800 mt-12 py-6 text-center text-slate-500 text-sm">
-        GSE Market Watch • Data sourced from Ghana Stock Exchange • Risk-free rate: Ghana 91-day T-bill
+        GSE Market Watch • Daily prices from the Ghana Stock Exchange, June 2007 onwards (the earliest daily data the GSE publishes) • Risk-free rate: Bank of Ghana 91-day T-bill, {riskFreeLabel} as at {RISK_FREE_AS_OF} • For education only, not investment advice
       </footer>
     </div>
   );

@@ -1,6 +1,6 @@
 {
   "last_updated": "24 Dec 2026",
-  "generated_at": "2026-12-29T01:44:02.026924",
+  "generated_at": "2026-12-29T01:52:42.050667",
   "stock_count": 43,
   "stocks": [
     {
@@ -2028,13 +2028,6 @@
         },
         {
           "date": "2008-08-22",
-          "close": 0.35,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
           "close": 0.35,
           "volume": 0,
           "change": 0.0,
@@ -29573,7 +29566,7 @@
         },
         {
           "date": "2024-09-24",
-          "close": 0.42,
+          "close": 0.41,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -31708,13 +31701,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 0.42,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2025-12-20",
           "close": 0.42,
           "volume": 0,
           "change": 0.0,
@@ -45703,8 +45689,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 5.72,
-          "volume": 0,
+          "close": 3.7,
+          "volume": 771,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -46361,8 +46347,8 @@
         },
         {
           "date": "2024-07-01",
-          "close": 32.38,
-          "volume": -278,
+          "close": 4.8,
+          "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -46774,8 +46760,8 @@
         },
         {
           "date": "2024-09-24",
-          "close": 16.35,
-          "volume": 2052,
+          "close": 4.8,
+          "volume": 173,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -48902,13 +48888,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 16.2,
-          "volume": 40,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2025-12-20",
           "close": 16.2,
           "volume": 40,
           "change": 0.0,
@@ -66186,13 +66165,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 5.06,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 5.06,
           "volume": 0,
@@ -69969,13 +69941,6 @@
         },
         {
           "date": "2008-08-22",
-          "close": 30.0,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
           "close": 30.0,
           "volume": 0,
           "change": 0.0,
@@ -99683,13 +99648,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 37.0,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 37.0,
           "volume": 0,
@@ -101443,8 +101401,8 @@
     },
     {
       "symbol": "ALLGH",
-      "name": "Alliance Insurance",
-      "sector": "Insurance",
+      "name": "Atlantic Lithium Limited",
+      "sector": "Mining",
       "price": 5.3,
       "prevClose": 5.3,
       "change": 0.0,
@@ -102115,8 +102073,8 @@
         },
         {
           "date": "2024-09-24",
-          "close": 6.12,
-          "volume": 20,
+          "close": 6.15,
+          "volume": 1,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -104257,13 +104215,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 6.12,
-          "volume": 366,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2025-12-20",
           "close": 6.12,
           "volume": 366,
           "change": 0.0,
@@ -115972,8 +115923,8 @@
     },
     {
       "symbol": "ASG",
-      "name": "Aradel Holdings",
-      "sector": "Energy",
+      "name": "Asante Gold Corporation",
+      "sector": "Mining",
       "price": 8.89,
       "prevClose": 8.89,
       "change": 0.0,
@@ -121956,13 +121907,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 8.89,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 8.89,
           "volume": 0,
@@ -125741,13 +125685,6 @@
           "date": "2008-08-22",
           "close": 1.3,
           "volume": 3000,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
-          "close": 0.5,
-          "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -150385,13 +150322,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2023-01-09",
-          "close": 21.57,
-          "volume": 589,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2023-01-10",
           "close": 7.65,
           "volume": 0,
@@ -152234,8 +152164,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 25.26,
-          "volume": 0,
+          "close": 21.54,
+          "volume": 593,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -153305,10 +153235,10 @@
         },
         {
           "date": "2024-09-24",
-          "close": 37.81,
-          "volume": 1010,
-          "change": 0.03,
-          "changePercent": 0.08
+          "close": 25.21,
+          "volume": 0,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2024-09-25",
@@ -155453,13 +155383,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 55.82,
-          "volume": 13,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 55.82,
           "volume": 450,
@@ -157213,7 +157136,7 @@
       "change": -0.01,
       "changePercent": -1.35,
       "yearHigh": 0.94,
-      "yearLow": 0.61,
+      "yearLow": 0.58,
       "volume": 135681,
       "avgVolume10d": 444389,
       "avgVolume30d": 450074,
@@ -159238,13 +159161,6 @@
           "date": "2008-08-22",
           "close": 0.7,
           "volume": 1100,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
-          "close": 0.34,
-          "volume": 7300,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -166460,10 +166376,10 @@
         },
         {
           "date": "2012-12-04",
-          "close": 0.39,
-          "volume": 20000,
-          "change": 0.01,
-          "changePercent": 2.63
+          "close": 0.38,
+          "volume": 1700,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2012-12-05",
@@ -185710,8 +185626,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 0.41,
-          "volume": 54,
+          "close": 0.48,
+          "volume": 5000,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -186781,8 +186697,8 @@
         },
         {
           "date": "2024-09-24",
-          "close": 0.57,
-          "volume": 75060,
+          "close": 0.31,
+          "volume": 1109,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -188447,10 +188363,10 @@
         },
         {
           "date": "2025-09-12",
-          "close": 0.52,
-          "volume": 47427,
-          "change": 0.01,
-          "changePercent": 1.96
+          "close": 0.51,
+          "volume": 5790,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2025-09-15",
@@ -188923,13 +188839,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 0.65,
-          "volume": 1187550,
-          "change": 0.02,
-          "changePercent": 3.17
-        },
-        {
-          "date": "2025-12-20",
           "close": 0.65,
           "volume": 1187550,
           "change": 0.02,
@@ -190683,7 +190592,7 @@
     {
       "symbol": "CLYD",
       "name": "Clydestone Ghana",
-      "sector": "Manufacturing",
+      "sector": "Technology",
       "price": 3.0,
       "prevClose": 3.15,
       "change": -0.15,
@@ -192712,13 +192621,6 @@
         },
         {
           "date": "2008-08-22",
-          "close": 0.08,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
           "close": 0.08,
           "volume": 0,
           "change": 0.0,
@@ -220278,7 +220180,7 @@
         },
         {
           "date": "2024-09-24",
-          "close": 0.16,
+          "close": 0.03,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -221467,13 +221369,6 @@
           "changePercent": 14.29
         },
         {
-          "date": "2025-06-05",
-          "close": 0.05,
-          "volume": 60000,
-          "change": 0.01,
-          "changePercent": 25.0
-        },
-        {
           "date": "2025-06-09",
           "close": 0.08,
           "volume": 0,
@@ -222420,13 +222315,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 0.46,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2025-12-20",
           "close": 0.46,
           "volume": 0,
           "change": 0.0,
@@ -226210,13 +226098,6 @@
         {
           "date": "2008-08-22",
           "close": 0.16,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
-          "close": 0.17,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -233454,10 +233335,10 @@
         },
         {
           "date": "2012-12-04",
-          "close": 0.14,
-          "volume": 3500,
-          "change": 0.01,
-          "changePercent": 7.69
+          "close": 0.13,
+          "volume": 0,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2012-12-05",
@@ -252704,7 +252585,7 @@
         },
         {
           "date": "2024-02-12",
-          "close": 0.14,
+          "close": 0.1,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -253775,7 +253656,7 @@
         },
         {
           "date": "2024-09-24",
-          "close": 0.14,
+          "close": 0.12,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -255917,13 +255798,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 0.14,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2025-12-20",
           "close": 0.14,
           "volume": 0,
           "change": 0.0,
@@ -259712,13 +259586,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2008-08-23",
-          "close": 0.05,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2008-08-25",
           "close": 0.05,
           "volume": 0,
@@ -262846,13 +262713,6 @@
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
-        },
-        {
-          "date": "2010-07-02",
-          "close": 0.01,
-          "volume": 41100,
-          "change": -0.01,
-          "changePercent": -50.0
         },
         {
           "date": "2010-07-05",
@@ -268147,13 +268007,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2013-08-15",
-          "close": 0.01,
-          "volume": 20000,
-          "change": -0.01,
-          "changePercent": -50.0
-        },
-        {
           "date": "2013-08-16",
           "close": 0.02,
           "volume": 20000,
@@ -270702,13 +270555,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2015-02-05",
-          "close": 0.01,
-          "volume": 54800,
-          "change": -0.01,
-          "changePercent": -50.0
-        },
-        {
           "date": "2015-02-06",
           "close": 0.02,
           "volume": 400,
@@ -272282,13 +272128,6 @@
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
-        },
-        {
-          "date": "2016-01-08",
-          "close": 0.01,
-          "volume": 12900,
-          "change": -0.01,
-          "changePercent": -50.0
         },
         {
           "date": "2016-01-11",
@@ -287272,8 +287111,8 @@
         },
         {
           "date": "2024-09-24",
-          "close": 0.03,
-          "volume": 0,
+          "close": 0.02,
+          "volume": 320,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -289420,13 +289259,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 0.05,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 0.05,
           "volume": 0,
@@ -291173,7 +291005,7 @@
     },
     {
       "symbol": "DASPHARMA",
-      "name": "DAS Pharma",
+      "name": "Dannex Ayrton Starwin",
       "sector": "Healthcare",
       "price": 0.68,
       "prevClose": 0.66,
@@ -301371,13 +301203,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 0.38,
-          "volume": 1935,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 0.38,
           "volume": 0,
@@ -303124,8 +302949,8 @@
     },
     {
       "symbol": "DIGICUT",
-      "name": "Digicut",
-      "sector": "Technology",
+      "name": "Digicut Advertising and Production",
+      "sector": "Media & Advertising",
       "price": 0.33,
       "prevClose": 0.36,
       "change": -0.03,
@@ -316347,13 +316172,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 0.09,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2025-12-20",
           "close": 0.09,
           "volume": 0,
           "change": 0.0,
@@ -332715,10 +332533,10 @@
         },
         {
           "date": "2024-09-24",
-          "close": 10.0,
-          "volume": 1000,
-          "change": 0.65,
-          "changePercent": 6.95
+          "close": 6.1,
+          "volume": 2,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2024-09-25",
@@ -334863,13 +334681,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 25.0,
-          "volume": 4782,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 25.0,
           "volume": 235,
@@ -336623,7 +336434,7 @@
       "change": 0.02,
       "changePercent": 0.24,
       "yearHigh": 12.16,
-      "yearLow": 3.48,
+      "yearLow": 3.46,
       "volume": 1202,
       "avgVolume10d": 2663,
       "avgVolume30d": 16675,
@@ -359310,8 +359121,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 2.05,
-          "volume": 0,
+          "close": 2.39,
+          "volume": 2152,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -360381,7 +360192,7 @@
         },
         {
           "date": "2024-09-24",
-          "close": 3.1,
+          "close": 1.81,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -362529,13 +362340,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 3.46,
-          "volume": 7,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 3.46,
           "volume": 21,
@@ -364289,7 +364093,7 @@
       "change": 0.11,
       "changePercent": 9.02,
       "yearHigh": 2.82,
-      "yearLow": 0.76,
+      "yearLow": 0.74,
       "volume": 80228,
       "avgVolume10d": 125010,
       "avgVolume30d": 95312,
@@ -366313,13 +366117,6 @@
         {
           "date": "2008-08-22",
           "close": 0.45,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
-          "close": 1.17,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -392800,8 +392597,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 0.44,
-          "volume": 0,
+          "close": 0.15,
+          "volume": 1,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -393871,8 +393668,8 @@
         },
         {
           "date": "2024-09-24",
-          "close": 0.89,
-          "volume": 42320,
+          "close": 0.17,
+          "volume": 533,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -396019,13 +395816,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 0.77,
-          "volume": 25241,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 0.77,
           "volume": 151836,
@@ -397772,8 +397562,8 @@
     },
     {
       "symbol": "FAB",
-      "name": "FAB",
-      "sector": "General",
+      "name": "First Atlantic Bank",
+      "sector": "Banking",
       "price": 8.2,
       "prevClose": 8.2,
       "change": 0.0,
@@ -399531,14 +399321,14 @@
     },
     {
       "symbol": "FBG",
-      "name": "FBG",
-      "sector": "General",
+      "name": "Fidelity Bank Ghana",
+      "sector": "Banking",
       "price": 10.08,
       "prevClose": 10.04,
       "change": 0.04,
       "changePercent": 0.4,
       "yearHigh": 10.47,
-      "yearLow": 10.0,
+      "yearLow": 10.04,
       "volume": 13342,
       "avgVolume10d": 0,
       "avgVolume30d": 0,
@@ -401602,13 +401392,6 @@
           "volume": 3800,
           "change": 0.02,
           "changePercent": 0.43
-        },
-        {
-          "date": "2008-08-23",
-          "close": 2.11,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
         },
         {
           "date": "2008-08-25",
@@ -428093,8 +427876,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 3.7,
-          "volume": 15,
+          "close": 3.3,
+          "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -429164,10 +428947,10 @@
         },
         {
           "date": "2024-09-24",
-          "close": 5.1,
-          "volume": 76982,
-          "change": 0.3,
-          "changePercent": 6.25
+          "close": 3.5,
+          "volume": 2027,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2024-09-25",
@@ -430830,10 +430613,10 @@
         },
         {
           "date": "2025-09-12",
-          "close": 4.62,
-          "volume": 84113,
-          "change": 0.21,
-          "changePercent": 4.76
+          "close": 4.41,
+          "volume": 3,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2025-09-15",
@@ -431306,13 +431089,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 8.0,
-          "volume": 2199,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2025-12-20",
           "close": 8.0,
           "volume": 2199,
           "change": 0.0,
@@ -433072,7 +432848,7 @@
       "change": 0.0,
       "changePercent": 0.0,
       "yearHigh": 52.0,
-      "yearLow": 20.11,
+      "yearLow": 17.82,
       "volume": 23949,
       "avgVolume10d": 27385,
       "avgVolume30d": 30090,
@@ -435099,13 +434875,6 @@
           "volume": 1300,
           "change": 0.0,
           "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
-          "close": 0.8,
-          "volume": 6200,
-          "change": 0.0,
-          "changePercent": 0.06
         },
         {
           "date": "2008-08-25",
@@ -442340,10 +442109,10 @@
         },
         {
           "date": "2012-12-04",
-          "close": 2.12,
-          "volume": 200,
-          "change": -0.02,
-          "changePercent": -0.93
+          "close": 2.14,
+          "volume": 0,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2012-12-05",
@@ -457180,8 +456949,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 6.43,
-          "volume": 122,
+          "close": 3.4,
+          "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -458251,10 +458020,10 @@
         },
         {
           "date": "2024-09-24",
-          "close": 14.03,
-          "volume": 8173,
-          "change": 0.02,
-          "changePercent": 0.14
+          "close": 6.0,
+          "volume": 100,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2024-09-25",
@@ -460393,13 +460162,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 20.0,
-          "volume": 2606,
-          "change": 0.08,
-          "changePercent": 0.4
-        },
-        {
-          "date": "2025-12-20",
           "close": 20.0,
           "volume": 2606,
           "change": 0.08,
@@ -464179,13 +463941,6 @@
           "volume": 6500,
           "change": 0.04,
           "changePercent": 1.59
-        },
-        {
-          "date": "2008-08-23",
-          "close": 0.97,
-          "volume": 1100,
-          "change": 0.0,
-          "changePercent": 0.05
         },
         {
           "date": "2008-08-25",
@@ -488821,13 +488576,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2023-01-09",
-          "close": 3.4,
-          "volume": 544,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2023-01-10",
           "close": 2.05,
           "volume": 0,
@@ -490670,8 +490418,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 5.6,
-          "volume": 0,
+          "close": 4.44,
+          "volume": 14,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -491741,10 +491489,10 @@
         },
         {
           "date": "2024-09-24",
-          "close": 5.47,
-          "volume": 200231,
-          "change": -0.58,
-          "changePercent": -9.59
+          "close": 5.16,
+          "volume": 0,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2024-09-25",
@@ -493889,13 +493637,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 6.6,
-          "volume": 3107,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 6.6,
           "volume": 1222,
@@ -495648,7 +495389,7 @@
       "prevClose": 371.0,
       "change": 0.0,
       "changePercent": 0.0,
-      "yearHigh": 533.93,
+      "yearHigh": 546.0,
       "yearLow": 370.0,
       "volume": 53,
       "avgVolume10d": 6460,
@@ -515396,10 +515137,10 @@
         },
         {
           "date": "2024-02-12",
-          "close": 426.4,
-          "volume": 450,
-          "change": -6.6,
-          "changePercent": -1.52
+          "close": 239.7,
+          "volume": 0,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2024-02-13",
@@ -516460,8 +516201,8 @@
         },
         {
           "date": "2024-09-24",
-          "close": 472.4,
-          "volume": 35,
+          "close": 397.96,
+          "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -518119,10 +517860,10 @@
         },
         {
           "date": "2025-09-12",
-          "close": 453.25,
-          "volume": 2823,
-          "change": 45.33,
-          "changePercent": 11.11
+          "close": 407.92,
+          "volume": 0,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2025-09-15",
@@ -518595,13 +518336,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 479.07,
-          "volume": 31354,
-          "change": -1.6,
-          "changePercent": -0.33
-        },
-        {
-          "date": "2025-12-20",
           "close": 479.07,
           "volume": 31354,
           "change": -1.6,
@@ -520361,7 +520095,7 @@
       "change": 0.0,
       "changePercent": 0.0,
       "yearHigh": 8.01,
-      "yearLow": 2.96,
+      "yearLow": 2.61,
       "volume": 289,
       "avgVolume10d": 29706,
       "avgVolume30d": 14906,
@@ -537658,8 +537392,8 @@
         },
         {
           "date": "2017-12-21",
-          "close": 2.67,
-          "volume": 215500,
+          "close": 2.66,
+          "volume": 136200,
           "change": 0.01,
           "changePercent": 0.38
         },
@@ -539100,10 +538834,10 @@
         },
         {
           "date": "2018-10-24",
-          "close": 3.3,
-          "volume": 9600,
-          "change": 0.02,
-          "changePercent": 0.61
+          "close": 3.28,
+          "volume": 0,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2018-10-26",
@@ -548172,8 +547906,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 1.59,
-          "volume": 219,
+          "close": 1.5,
+          "volume": 3815,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -549243,8 +548977,8 @@
         },
         {
           "date": "2024-09-24",
-          "close": 2.38,
-          "volume": 463,
+          "close": 1.5,
+          "volume": 2109,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -551385,13 +551119,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 2.93,
-          "volume": 5087,
-          "change": 0.02,
-          "changePercent": 0.69
-        },
-        {
-          "date": "2025-12-20",
           "close": 2.93,
           "volume": 5087,
           "change": 0.02,
@@ -571000,13 +570727,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 0.1,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 0.1,
           "volume": 10,
@@ -572760,8 +572480,8 @@
     },
     {
       "symbol": "IIL",
-      "name": "Industrial & Infra",
-      "sector": "Industrial",
+      "name": "Intravenous Infusions",
+      "sector": "Healthcare",
       "price": 0.6,
       "prevClose": 0.58,
       "change": 0.02,
@@ -590007,13 +589727,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 0.05,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 0.05,
           "volume": 0,
@@ -591767,14 +591480,14 @@
     },
     {
       "symbol": "KASA",
-      "name": "KASA",
-      "sector": "General",
+      "name": "Kasapreko",
+      "sector": "Food & Beverage",
       "price": 1.62,
       "prevClose": 1.6,
       "change": 0.02,
       "changePercent": 1.25,
       "yearHigh": 2.3,
-      "yearLow": 1.2,
+      "yearLow": 1.32,
       "volume": 203661,
       "avgVolume10d": 330054,
       "avgVolume30d": 293800,
@@ -612831,13 +612544,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 5.2,
-          "volume": 2,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 5.2,
           "volume": 0,
@@ -632615,13 +632321,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 0.1,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 0.1,
           "volume": 0,
@@ -632693,13 +632392,6 @@
         },
         {
           "date": "2026-01-08",
-          "close": 0.1,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2026-01-11",
           "close": 0.1,
           "volume": 0,
           "change": 0.0,
@@ -634389,7 +634081,7 @@
       "change": 0.21,
       "changePercent": 3.22,
       "yearHigh": 7.15,
-      "yearLow": 4.2,
+      "yearLow": 4.05,
       "volume": 234497,
       "avgVolume10d": 808427,
       "avgVolume30d": 867482,
@@ -634634,10 +634326,10 @@
         },
         {
           "date": "2018-10-24",
-          "close": 0.91,
-          "volume": 5800,
-          "change": 0.01,
-          "changePercent": 1.11
+          "close": 0.9,
+          "volume": 5600,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2018-10-26",
@@ -641850,13 +641542,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2023-01-09",
-          "close": 1.4,
-          "volume": 28039,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2023-01-10",
           "close": 0.88,
           "volume": 100,
@@ -643699,8 +643384,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 2.76,
-          "volume": 48450,
+          "close": 1.4,
+          "volume": 177272,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -644770,10 +644455,10 @@
         },
         {
           "date": "2024-09-24",
-          "close": 4.12,
-          "volume": 109367,
-          "change": 0.02,
-          "changePercent": 0.49
+          "close": 2.2,
+          "volume": 28549,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2024-09-25",
@@ -646436,10 +646121,10 @@
         },
         {
           "date": "2025-09-12",
-          "close": 3.74,
-          "volume": 480058,
-          "change": 0.04,
-          "changePercent": 1.08
+          "close": 3.7,
+          "volume": 8746,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2025-09-15",
@@ -646912,13 +646597,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 4.19,
-          "volume": 80843,
-          "change": -0.01,
-          "changePercent": -0.24
-        },
-        {
-          "date": "2025-12-20",
           "close": 4.19,
           "volume": 80843,
           "change": -0.01,
@@ -650709,13 +650387,6 @@
         {
           "date": "2008-08-22",
           "close": 0.22,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
-          "close": 0.24,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -682175,7 +681846,7 @@
       "change": 0.0,
       "changePercent": 0.0,
       "yearHigh": 5.58,
-      "yearLow": 1.3,
+      "yearLow": 1.25,
       "volume": 3849,
       "avgVolume10d": 1302,
       "avgVolume30d": 1139,
@@ -692122,8 +691793,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 0.6,
-          "volume": 65,
+          "close": 0.48,
+          "volume": 2,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -693193,8 +692864,8 @@
         },
         {
           "date": "2024-09-24",
-          "close": 1.18,
-          "volume": 143,
+          "close": 0.6,
+          "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -695335,13 +695006,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 1.25,
-          "volume": 1,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2025-12-20",
           "close": 1.25,
           "volume": 1,
           "change": 0.0,
@@ -715377,13 +715041,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 0.55,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 0.55,
           "volume": 0,
@@ -717144,7 +716801,7 @@
       "change": 0.0,
       "changePercent": 0.0,
       "yearHigh": 79.41,
-      "yearLow": 29.22,
+      "yearLow": 29.11,
       "volume": 47,
       "avgVolume10d": 35,
       "avgVolume30d": 45,
@@ -719162,13 +718819,6 @@
           "date": "2008-08-22",
           "close": 38.0,
           "volume": 2500,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
-          "close": 20.0,
-          "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -726398,10 +726048,10 @@
         },
         {
           "date": "2012-12-04",
-          "close": 8.94,
-          "volume": 230,
-          "change": 0.02,
-          "changePercent": 0.22
+          "close": 8.92,
+          "volume": 2050,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2012-12-05",
@@ -735134,10 +734784,10 @@
         },
         {
           "date": "2017-12-21",
-          "close": 25.0,
-          "volume": 43580,
-          "change": 1.0,
-          "changePercent": 4.17
+          "close": 24.0,
+          "volume": 0,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2017-12-27",
@@ -745648,7 +745298,7 @@
         },
         {
           "date": "2024-02-12",
-          "close": 25.01,
+          "close": 17.53,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -746719,10 +746369,10 @@
         },
         {
           "date": "2024-09-24",
-          "close": 28.02,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
+          "close": 22.1,
+          "volume": 958,
+          "change": 2.0,
+          "changePercent": 9.95
         },
         {
           "date": "2024-09-25",
@@ -748867,13 +748517,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 29.16,
-          "volume": 7,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 29.16,
           "volume": 0,
@@ -750627,8 +750270,8 @@
     },
     {
       "symbol": "SCBPREF",
-      "name": "SCBPREF",
-      "sector": "General",
+      "name": "Standard Chartered Bank Ghana (Preference)",
+      "sector": "Banking",
       "price": 0.99,
       "prevClose": 0.99,
       "change": 0.0,
@@ -751944,7 +751587,7 @@
       "prevClose": 3.8,
       "change": 0.12,
       "changePercent": 3.16,
-      "yearHigh": 6.09,
+      "yearHigh": 6.99,
       "yearLow": 1.2,
       "volume": 8487,
       "avgVolume10d": 22631,
@@ -770362,10 +770005,10 @@
         },
         {
           "date": "2018-10-24",
-          "close": 0.15,
-          "volume": 16400,
-          "change": 0.01,
-          "changePercent": 7.14
+          "close": 0.14,
+          "volume": 3100,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2018-10-26",
@@ -779434,8 +779077,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 0.27,
-          "volume": 6,
+          "close": 0.24,
+          "volume": 1000,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -780505,8 +780148,8 @@
         },
         {
           "date": "2024-09-24",
-          "close": 1.05,
-          "volume": 18422,
+          "close": 0.25,
+          "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -782653,13 +782296,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 1.2,
-          "volume": 39183,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 1.2,
           "volume": 45614,
@@ -784413,7 +784049,7 @@
       "change": 0.0,
       "changePercent": 0.0,
       "yearHigh": 11.51,
-      "yearLow": 4.17,
+      "yearLow": 4.1,
       "volume": 2083,
       "avgVolume10d": 7184,
       "avgVolume30d": 17246,
@@ -792169,10 +791805,10 @@
         },
         {
           "date": "2017-12-21",
-          "close": 0.8,
-          "volume": 800,
+          "close": 0.79,
+          "volume": 11300,
           "change": 0.01,
-          "changePercent": 1.27
+          "changePercent": 1.28
         },
         {
           "date": "2017-12-27",
@@ -800834,13 +800470,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2023-01-09",
-          "close": 1.57,
-          "volume": 137,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2023-01-10",
           "close": 1.0,
           "volume": 49,
@@ -802683,8 +802312,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 1.5,
-          "volume": 85567,
+          "close": 1.57,
+          "volume": 23270,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -803754,10 +803383,10 @@
         },
         {
           "date": "2024-09-24",
-          "close": 2.07,
-          "volume": 10100,
-          "change": 0.02,
-          "changePercent": 0.98
+          "close": 1.5,
+          "volume": 200,
+          "change": 0.0,
+          "changePercent": 0.0
         },
         {
           "date": "2024-09-25",
@@ -805902,13 +805531,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 4.49,
-          "volume": 3705,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 4.49,
           "volume": 1400,
@@ -807656,7 +807278,7 @@
     {
       "symbol": "SWL",
       "name": "Sam Woode Limited",
-      "sector": "Retail",
+      "sector": "Publishing",
       "price": 0.05,
       "prevClose": 0.05,
       "change": 0.0,
@@ -809678,13 +809300,6 @@
         },
         {
           "date": "2008-08-22",
-          "close": 0.03,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
           "close": 0.03,
           "volume": 0,
           "change": 0.0,
@@ -834768,14 +834383,14 @@
     },
     {
       "symbol": "TBL",
-      "name": "Trust Bank Gambia",
+      "name": "Trust Bank Limited (The Gambia)",
       "sector": "Banking",
       "price": 1.2,
       "prevClose": 1.2,
       "change": 0.0,
       "changePercent": 0.0,
       "yearHigh": 1.32,
-      "yearLow": 1.2,
+      "yearLow": 1.1,
       "volume": 260,
       "avgVolume10d": 13539,
       "avgVolume30d": 124219,
@@ -836798,13 +836413,6 @@
         },
         {
           "date": "2008-08-22",
-          "close": 1.33,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
           "close": 1.33,
           "volume": 0,
           "change": 0.0,
@@ -863286,7 +862894,7 @@
         },
         {
           "date": "2024-02-12",
-          "close": 0.83,
+          "close": 0.82,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -864357,7 +863965,7 @@
         },
         {
           "date": "2024-09-24",
-          "close": 1.1,
+          "close": 0.83,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -866499,13 +866107,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 1.2,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2025-12-20",
           "close": 1.2,
           "volume": 0,
           "change": 0.0,
@@ -892631,13 +892232,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 11.92,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 11.92,
           "volume": 0,
@@ -894384,7 +893978,7 @@
     },
     {
       "symbol": "TOTAL",
-      "name": "TotalEnergies Marketing Ghana",
+      "name": "TotalEnergies Ghana",
       "sector": "Oil & Gas",
       "price": 35.24,
       "prevClose": 35.24,
@@ -896345,13 +895939,6 @@
         {
           "date": "2008-08-22",
           "close": 7.2,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
-          "date": "2008-08-23",
-          "close": 5.48,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -920983,13 +920570,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2023-01-09",
-          "close": 9.0,
-          "volume": 100,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2023-01-10",
           "close": 4.0,
           "volume": 0,
@@ -922832,8 +922412,8 @@
         },
         {
           "date": "2024-02-12",
-          "close": 13.41,
-          "volume": 451,
+          "close": 9.5,
+          "volume": 838,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -926038,13 +925618,6 @@
         },
         {
           "date": "2025-12-19",
-          "close": 40.3,
-          "volume": 1228,
-          "change": -0.05,
-          "changePercent": -0.12
-        },
-        {
-          "date": "2025-12-20",
           "close": 40.3,
           "volume": 1228,
           "change": -0.05,
@@ -929824,13 +929397,6 @@
           "volume": 1100,
           "change": 0.04,
           "changePercent": 1.33
-        },
-        {
-          "date": "2008-08-23",
-          "close": 2.0,
-          "volume": 0,
-          "change": 0.0,
-          "changePercent": 0.0
         },
         {
           "date": "2008-08-25",
@@ -954459,13 +954025,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2023-01-09",
-          "close": 8.11,
-          "volume": 5,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2023-01-10",
           "close": 3.5,
           "volume": 1000,
@@ -956308,7 +955867,7 @@
         },
         {
           "date": "2024-02-12",
-          "close": 19.5,
+          "close": 9.79,
           "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
@@ -957379,8 +956938,8 @@
         },
         {
           "date": "2024-09-24",
-          "close": 20.0,
-          "volume": 60,
+          "close": 16.01,
+          "volume": 0,
           "change": 0.0,
           "changePercent": 0.0
         },
@@ -959520,13 +959079,6 @@
           "changePercent": 0.0
         },
         {
-          "date": "2025-12-20",
-          "close": 19.79,
-          "volume": 303,
-          "change": 0.0,
-          "changePercent": 0.0
-        },
-        {
           "date": "2025-12-22",
           "close": 19.79,
           "volume": 172,
@@ -961273,14 +960825,14 @@
     },
     {
       "symbol": "ZEN",
-      "name": "ZEN",
-      "sector": "General",
+      "name": "ZEN Petroleum Holdings",
+      "sector": "Oil & Gas",
       "price": 8.33,
       "prevClose": 8.33,
       "change": 0.0,
       "changePercent": 0.0,
       "yearHigh": 12.61,
-      "yearLow": 5.0,
+      "yearLow": 5.05,
       "volume": 1230,
       "avgVolume10d": 598,
       "avgVolume30d": 1280,

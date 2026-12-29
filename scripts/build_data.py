@@ -3,6 +3,7 @@ Converts seed CSVs to gse_data.json for the React frontend
 Run this locally or via GitHub Actions before deploy
 """
 
+import numpy as np
 import pandas as pd
 import json
 import os
@@ -35,16 +36,16 @@ STOCK_NAMES = {
     "AADS": "AngloGold Ashanti (Dep)",
     "ADB": "Agricultural Development Bank",
     "AGA": "AngloGold Ashanti",
-    "ALLGH": "Alliance Insurance",
+    "ALLGH": "Atlantic Lithium Limited",
     "ALW": "Aluworks Limited",
-    "ASG": "Aradel Holdings",
+    "ASG": "Asante Gold Corporation",
     "BOPP": "Benso Oil Palm Plantation",
     "CAL": "CalBank Limited",
     "CLYD": "Clydestone Ghana",
     "CMLT": "Camelot Ghana",
     "CPC": "Cocoa Processing Company",
-    "DASPHARMA": "DAS Pharma",
-    "DIGICUT": "Digicut",
+    "DASPHARMA": "Dannex Ayrton Starwin",
+    "DIGICUT": "Digicut Advertising and Production",
     "EGH": "Ecobank Ghana",
     "EGL": "Enterprise Group Limited",
     "ETI": "Ecobank Transnational Inc",
@@ -54,7 +55,7 @@ STOCK_NAMES = {
     "GLD": "NewGold ETF",
     "GOIL": "Ghana Oil Company",
     "HORDS": "Hords Limited",
-    "IIL": "Industrial & Infra",
+    "IIL": "Intravenous Infusions",
     "MAC": "Mega African Capital",
     "MMH": "Meridian-Marshalls",
     "MTNGH": "MTN Ghana",
@@ -65,9 +66,14 @@ STOCK_NAMES = {
     "SIC": "SIC Insurance Company",
     "SOGEGH": "Societe Generale Ghana",
     "SWL": "Sam Woode Limited",
-    "TBL": "Trust Bank Gambia",
+    "FAB": "First Atlantic Bank",
+    "FBG": "Fidelity Bank Ghana",
+    "KASA": "Kasapreko",
+    "SCBPREF": "Standard Chartered Bank Ghana (Preference)",
+    "ZEN": "ZEN Petroleum Holdings",
+    "TBL": "Trust Bank Limited (The Gambia)",
     "TLW": "Tullow Oil",
-    "TOTAL": "TotalEnergies Marketing Ghana",
+    "TOTAL": "TotalEnergies Ghana",
     "UNIL": "Unilever Ghana"
 }
 
@@ -84,7 +90,7 @@ STOCK_SECTORS = {
     "TBL": "Banking",
     "SIC": "Insurance",
     "EGL": "Insurance",
-    "ALLGH": "Insurance",
+    "ALLGH": "Mining",
     "MTNGH": "Telecommunications",
     "GOIL": "Oil & Gas",
     "TOTAL": "Oil & Gas",
@@ -101,15 +107,20 @@ STOCK_SECTORS = {
     "AGA": "Mining",
     "AADS": "Mining",
     "GLD": "ETF",
-    "ASG": "Energy",
+    "ASG": "Mining",
     "DASPHARMA": "Healthcare",
-    "DIGICUT": "Technology",
+    "DIGICUT": "Media & Advertising",
     "HORDS": "Real Estate",
-    "IIL": "Industrial",
+    "IIL": "Healthcare",
     "MAC": "Financial Services",
     "MMH": "Financial Services",
-    "SWL": "Retail",
-    "CLYD": "Manufacturing"
+    "SWL": "Publishing",
+    "CLYD": "Technology",
+    "FAB": "Banking",
+    "FBG": "Banking",
+    "SCBPREF": "Banking",
+    "KASA": "Food & Beverage",
+    "ZEN": "Oil & Gas"
 }
 
 
@@ -142,6 +153,44 @@ def load_all_csvs():
     return pd.concat(all_dfs, ignore_index=True)
 
 
+def resolve_conflicts(group):
+    """Keep one row per date when the source lists the same date twice.
+
+    The GSE's own daily table repeats some dates with a second row whose
+    prices belong to another day (for example 24/09/2024 and 12/02/2024).
+    Keep the row whose close is nearest the previous trading day's close.
+    """
+    group = group.sort_values('date')
+    keep = []
+    prev_close = None
+    for _, rows in group.groupby('date', sort=True):
+        if len(rows) == 1 or prev_close is None:
+            row = rows.iloc[-1] if prev_close is None else rows.iloc[0]
+        else:
+            dist = (np.log(rows['close'] / prev_close)).abs()
+            row = rows.loc[dist.idxmin()]
+        keep.append(row.name)
+        prev_close = row['close']
+    return group.loc[keep]
+
+
+def drop_one_day_spikes(group, jump=0.5, settle=0.15):
+    """Drop single misdated rows that jump away and straight back.
+
+    A close more than 50% away from both neighbours, while the neighbours
+    are within 15% of each other, is a data error in the source, not a trade.
+    """
+    group = group.sort_values('date')
+    c = group['close'].to_numpy()
+    bad = np.zeros(len(c), dtype=bool)
+    for i in range(1, len(c) - 1):
+        a, b, n = c[i - 1], c[i], c[i + 1]
+        if abs(np.log(n / a)) < np.log(1 + settle) and \
+           abs(np.log(b / a)) > np.log(1 + jump) and abs(np.log(b / n)) > np.log(1 + jump):
+            bad[i] = True
+    return group[~bad]
+
+
 def clean_data(df):
     """Clean and validate data"""
     if df.empty:
@@ -162,10 +211,15 @@ def clean_data(df):
     
     # Filter bad rows
     df = df[(df['close'] > 0.001) & (df['close'] < 10000)]
-    
-    # Sort and dedupe
+
+    # The GSE trades Monday to Friday; weekend-dated rows are mislabelled
+    df = df[df['date'].dt.weekday < 5]
+
+    # Sort, then resolve rows that share a symbol and date
     df = df.sort_values(['symbol', 'date']).reset_index(drop=True)
-    df = df.drop_duplicates(subset=['symbol', 'date'], keep='last')
+    df = df.drop_duplicates(subset=['symbol', 'date', 'close'], keep='last')
+    df = pd.concat([drop_one_day_spikes(resolve_conflicts(g))
+                    for _, g in df.groupby('symbol')], ignore_index=True)
     
     # Calculate change percent
     df['change_pct'] = df.apply(
@@ -194,9 +248,10 @@ def build_stock_data(df, symbol):
     change = float(latest['change']) if pd.notna(latest['change']) else 0
     change_pct = float(latest['change_pct']) if pd.notna(latest['change_pct']) else 0
     
-    # Year high/low
-    year_high = float(latest['year_high']) if pd.notna(latest['year_high']) and latest['year_high'] > 0 else stock_df['close'].max()
-    year_low = float(latest['year_low']) if pd.notna(latest['year_low']) and latest['year_low'] > 0 else stock_df['close'].min()
+    # 52-week high/low from closing prices over the 52 weeks to the latest date
+    last_52w = stock_df[stock_df['date'] > latest['date'] - pd.Timedelta(weeks=52)]
+    year_high = float(last_52w['close'].max())
+    year_low = float(last_52w['close'].min())
     
     # Volume
     volume = int(latest['volume']) if pd.notna(latest['volume']) else 0
