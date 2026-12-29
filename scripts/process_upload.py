@@ -5,7 +5,11 @@ Processes uploaded GSE CSV files and updates individual seed files
 
 import pandas as pd
 import os
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent.resolve()))
+from fetch_gse_daily import read_csv_rows, write_rows  # noqa: E402
 
 SCRIPT_DIR = Path(__file__).parent.resolve()
 PROJECT_ROOT = SCRIPT_DIR.parent
@@ -31,9 +35,9 @@ def process_uploads():
     for csv_file in csv_files:
         print(f"\nProcessing: {csv_file.name}")
         try:
-            df = pd.read_csv(csv_file)
-            updated = process_file(df)
-            total_updated += updated
+            rows = read_csv_rows(csv_file)
+            write_rows(rows)
+            total_updated += len(rows)
             
             # Delete processed file
             os.remove(csv_file)

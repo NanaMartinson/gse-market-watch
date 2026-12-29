@@ -25,6 +25,9 @@ jobs:
           pip install pandas requests
           
       - name: Fetch new GSE daily prices
+        # The GSE site's security check can block GitHub's servers (HTTP 403).
+        # If it does, the job still rebuilds and the step shows a warning.
+        continue-on-error: true
         run: python scripts/fetch_gse_daily.py
         
       - name: Build data JSON

@@ -16,6 +16,8 @@ WordPress admin-ajax. This script:
 Usage:
     python scripts/fetch_gse_daily.py            # fetch everything new
     python scripts/fetch_gse_daily.py --since 25/09/2026
+    python scripts/fetch_gse_daily.py --file "Daily Shares.csv"   # import a CSV
+                                                 # downloaded from the GSE site
 
 Exits with status 1 if the GSE site cannot be reached (for example if its
 security check blocks the request), so the GitHub Action shows a failure
@@ -215,16 +217,34 @@ def write_rows(rows):
             continue
         fresh.sort(key=lambda r: parse_date(r[0]), reverse=True)
         with open(path, "w", newline="", encoding="utf-8") as fh:
-            writer = csv.writer(fh)
+            writer = csv.writer(fh, lineterminator="\n")
             writer.writerow(SEED_COLUMNS)
             writer.writerows(fresh + existing)
         print(f"  {symbol}: +{len(fresh)} day(s) -> {path.name}")
 
 
+def read_csv_rows(path):
+    """Rows from a Daily Shares CSV downloaded from the GSE site."""
+    with open(path, newline="", encoding="utf-8-sig") as fh:
+        reader = csv.reader(fh)
+        header = next(reader)
+        if [h.strip() for h in header[:2]] != SEED_COLUMNS[:2]:
+            raise ValueError(f"{path} does not look like a GSE Daily Shares CSV")
+        return [[v.strip() for v in r[:13]] for r in reader if len(r) >= 13 and r[1].strip()]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     parser.add_argument("--since", help="only add days after this date (DD/MM/YYYY)")
+    parser.add_argument("--file", action="append", help="import a GSE Daily Shares CSV instead of fetching")
     args = parser.parse_args()
+
+    if args.file:
+        for path in args.file:
+            rows = read_csv_rows(path)
+            print(f"Importing {len(rows)} rows from {path}")
+            write_rows(rows)
+        return
 
     since = parse_date(args.since) if args.since else latest_seed_date()
     print(f"Latest date already in seeds: {since}")

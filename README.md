@@ -91,12 +91,17 @@ Open http://localhost:5173
 
 ## Automated Updates
 
-The GitHub Action (`.github/workflows/daily_update.yml`) runs daily at 6 PM UTC:
+The GitHub Action (`.github/workflows/daily_update.yml`) runs at 6 PM UTC, Monday to Friday:
 
-1. Pulls latest code
-2. Runs `build_data.py` to regenerate JSON from CSVs
-3. Commits and pushes changes
-4. Vercel auto-deploys the update
+1. Runs `scripts/fetch_gse_daily.py`, which reads the official Daily Shares & ETFs table on [gse.com.gh](https://gse.com.gh/trading-and-data/) and adds every new trading day to `seeds/`
+2. Runs `build_data.py` to regenerate the JSON
+3. Commits and pushes, and Vercel redeploys
+
+The GSE site sits behind a security check that can block requests from GitHub's servers. When that happens the fetch step shows a warning and nothing new is added; use the upload method below, or run the fetch script from your own computer:
+
+```bash
+python scripts/fetch_gse_daily.py
+```
 
 To trigger manually: Go to Actions → Daily Data Update → Run workflow
 
@@ -104,7 +109,7 @@ To trigger manually: Go to Actions → Daily Data Update → Run workflow
 
 You can update the stock data by uploading CSV files directly on GitHub:
 
-1. Download the daily prices CSV from the GSE website
+1. Download the Daily Shares & ETFs CSV from the [GSE Trading & Data page](https://gse.com.gh/trading-and-data/) (any number of days)
 2. Go to the [`uploads/`](./uploads) folder in this repository
 3. Click "Add file" → "Upload files"
 4. Drag and drop your CSV file(s)
