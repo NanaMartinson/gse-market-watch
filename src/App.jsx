@@ -460,7 +460,7 @@ export default function GSEApp() {
              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <MetricCard 
                   label="Volatility (30d)" 
-                  value={metrics.volatility ? `${metrics.volatility.toFixed(2)}%` : 'N/A'} 
+                  value={metrics.volatility !== null && metrics.volatility !== undefined ? `${metrics.volatility.toFixed(2)}%` : 'N/A'} 
                   tooltip="Standard deviation of the last 30 daily returns, annualised (x √252)"
                 />
                 <MetricCard 

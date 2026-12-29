@@ -57,7 +57,7 @@ STOCK_NAMES = {
     "HORDS": "Hords Limited",
     "IIL": "Intravenous Infusions",
     "MAC": "Mega African Capital",
-    "MMH": "Meridian-Marshalls",
+    "MMH": "Meridian-Marshalls Holdings",
     "MTNGH": "MTN Ghana",
     "PBC": "Produce Buying Company",
     "RBGH": "Republic Bank Ghana",
