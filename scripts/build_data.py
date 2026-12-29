@@ -128,6 +128,9 @@ def load_all_csvs():
         try:
             df = pd.read_csv(file)
             df = df.rename(columns=COL_MAP)
+            # GSE marks some share codes with asterisks (e.g. **ALW**, PBC**)
+            if 'symbol' in df.columns:
+                df['symbol'] = df['symbol'].astype(str).str.replace('*', '', regex=False).str.strip()
             all_dfs.append(df)
             print(f"  Loaded {file.name}: {len(df)} rows")
         except Exception as e:
